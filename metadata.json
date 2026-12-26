@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Meridian",
+  "description": "Premium business website and real-time appointment booking platform with customer and admin dashboards, configurable business profile, hours, holidays, and notification integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
